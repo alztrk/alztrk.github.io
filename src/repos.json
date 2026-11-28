@@ -2,16 +2,20 @@
   {
     "name": "opentaskbar",
     "description": "Lightweight macOS-inspired floating dock and taskbar replacement for Windows 10 and 11",
-    "stars": 449,
-    "forks": 43,
+    "stars": 460,
+    "forks": 44,
     "language": "Rust",
     "topics": [
-      "csharp",
       "customization",
       "desktop",
       "dock",
-      "dotnet",
+      "gpui",
       "macos-dock",
+      "rust",
+      "rust-community",
+      "rust-crate",
+      "rust-lang",
+      "rustlang",
       "taskbar",
       "taskbar-customization",
       "taskbar-enhancement",
@@ -19,12 +23,11 @@
       "taskbar-widget",
       "windows",
       "windows-10",
-      "windows-11",
-      "wpf"
+      "windows-11"
     ],
     "url": "https://github.com/alztrk/opentaskbar",
     "homepage": null,
-    "pushed_at": "2026-11-27T18:52:56Z"
+    "pushed_at": "2026-11-28T11:26:27Z"
   },
   {
     "name": "opencode-ip-rotator",
@@ -75,7 +78,7 @@
   {
     "name": "openchat",
     "description": "A chat app for talking with different AI models, in the cloud or on your own device.",
-    "stars": 5,
+    "stars": 6,
     "forks": 1,
     "language": "Rust",
     "topics": [
