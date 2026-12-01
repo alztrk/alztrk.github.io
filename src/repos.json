@@ -2,7 +2,7 @@
   {
     "name": "opentaskbar",
     "description": "Lightweight macOS-inspired floating dock and taskbar replacement for Windows 10 and 11",
-    "stars": 487,
+    "stars": 493,
     "forks": 47,
     "language": "Rust",
     "topics": [
@@ -27,12 +27,12 @@
     ],
     "url": "https://github.com/alztrk/opentaskbar",
     "homepage": null,
-    "pushed_at": "2026-11-30T08:43:41Z"
+    "pushed_at": "2026-12-01T05:23:16Z"
   },
   {
     "name": "opencode-ip-rotator",
     "description": "Automated Cloudflare WARP IP rotator and proxy server for OpenCode Zen. Eliminates HTTP 429 rate limits, persists usage metrics in SQLite, and provides a clean management dashboard.",
-    "stars": 50,
+    "stars": 51,
     "forks": 15,
     "language": "Python",
     "topics": [
