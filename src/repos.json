@@ -2,8 +2,8 @@
   {
     "name": "opentaskbar",
     "description": "Lightweight macOS-inspired floating dock and taskbar replacement for Windows 10 and 11",
-    "stars": 558,
-    "forks": 48,
+    "stars": 587,
+    "forks": 50,
     "language": "Rust",
     "topics": [
       "customization",
