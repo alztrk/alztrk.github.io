@@ -2,7 +2,7 @@
   {
     "name": "opentaskbar",
     "description": "Lightweight macOS-inspired floating dock and taskbar replacement for Windows 10 and 11",
-    "stars": 698,
+    "stars": 706,
     "forks": 55,
     "language": "Rust",
     "topics": [
@@ -27,13 +27,13 @@
     ],
     "url": "https://github.com/alztrk/opentaskbar",
     "homepage": null,
-    "pushed_at": "2026-12-11T23:14:58Z"
+    "pushed_at": "2026-12-12T20:44:25Z"
   },
   {
     "name": "opencode-ip-rotator",
     "description": "Automated Cloudflare WARP IP rotator and proxy server for OpenCode Zen. Eliminates HTTP 429 rate limits, persists usage metrics in SQLite, and provides a clean management dashboard.",
-    "stars": 70,
-    "forks": 15,
+    "stars": 72,
+    "forks": 16,
     "language": "Python",
     "topics": [
       "ai-proxy",
@@ -51,7 +51,7 @@
     ],
     "url": "https://github.com/alztrk/opencode-ip-rotator",
     "homepage": null,
-    "pushed_at": "2026-11-07T11:54:11Z"
+    "pushed_at": "2026-12-12T14:50:40Z"
   },
   {
     "name": "OpenWidget",
@@ -115,6 +115,24 @@
     "url": "https://github.com/alztrk/awesome-turkish-dev",
     "homepage": null,
     "pushed_at": "2026-12-11T21:49:52Z"
+  },
+  {
+    "name": "plainui",
+    "description": "PlainUI is a native, customizable UI library for GPUI",
+    "stars": 2,
+    "forks": 1,
+    "language": "Rust",
+    "topics": [
+      "design-system",
+      "gpui",
+      "gui",
+      "rust",
+      "ui",
+      "widgets"
+    ],
+    "url": "https://github.com/alztrk/plainui",
+    "homepage": null,
+    "pushed_at": "2026-12-12T22:13:34Z"
   },
   {
     "name": "OpenMail",
