@@ -2,7 +2,7 @@
   {
     "name": "opentaskbar",
     "description": "Lightweight macOS-inspired floating dock and taskbar replacement for Windows 10 and 11",
-    "stars": 691,
+    "stars": 698,
     "forks": 55,
     "language": "Rust",
     "topics": [
@@ -27,13 +27,13 @@
     ],
     "url": "https://github.com/alztrk/opentaskbar",
     "homepage": null,
-    "pushed_at": "2026-12-11T09:18:15Z"
+    "pushed_at": "2026-12-11T23:14:58Z"
   },
   {
     "name": "opencode-ip-rotator",
     "description": "Automated Cloudflare WARP IP rotator and proxy server for OpenCode Zen. Eliminates HTTP 429 rate limits, persists usage metrics in SQLite, and provides a clean management dashboard.",
-    "stars": 69,
-    "forks": 16,
+    "stars": 70,
+    "forks": 15,
     "language": "Python",
     "topics": [
       "ai-proxy",
@@ -114,7 +114,7 @@
     "topics": [],
     "url": "https://github.com/alztrk/awesome-turkish-dev",
     "homepage": null,
-    "pushed_at": "2026-11-01T13:01:56Z"
+    "pushed_at": "2026-12-11T21:49:52Z"
   },
   {
     "name": "OpenMail",
@@ -159,17 +159,6 @@
     "url": "https://github.com/alztrk/turkish-code-instructions",
     "homepage": null,
     "pushed_at": "2026-06-23T21:17:36Z"
-  },
-  {
-    "name": "opentaskbar-gpui",
-    "description": "gpui 0.2.2 source with the unused AVIF encoder feature removed for OpenTaskbar",
-    "stars": 0,
-    "forks": 0,
-    "language": "Rust",
-    "topics": [],
-    "url": "https://github.com/alztrk/opentaskbar-gpui",
-    "homepage": null,
-    "pushed_at": "2026-12-03T22:32:19Z"
   },
   {
     "name": "MouseKeyboardMacroRecorder",
