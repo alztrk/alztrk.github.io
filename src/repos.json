@@ -27,12 +27,12 @@
     ],
     "url": "https://github.com/alztrk/opentaskbar",
     "homepage": null,
-    "pushed_at": "2026-12-18T10:56:14Z"
+    "pushed_at": "2026-12-18T13:43:02Z"
   },
   {
     "name": "opencode-ip-rotator",
     "description": "Automated Cloudflare WARP IP rotator and proxy server for OpenCode Zen. Eliminates HTTP 429 rate limits, persists usage metrics in SQLite, and provides a clean management dashboard.",
-    "stars": 77,
+    "stars": 78,
     "forks": 17,
     "language": "Python",
     "topics": [
