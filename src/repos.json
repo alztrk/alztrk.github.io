@@ -2,7 +2,7 @@
   {
     "name": "opentaskbar",
     "description": "Lightweight macOS-inspired floating dock and taskbar replacement for Windows 10 and 11",
-    "stars": 766,
+    "stars": 769,
     "forks": 63,
     "language": "Rust",
     "topics": [
@@ -193,7 +193,7 @@
     ],
     "url": "https://github.com/alztrk/bozkurt",
     "homepage": null,
-    "pushed_at": "2026-12-20T21:49:00Z"
+    "pushed_at": "2026-12-21T04:23:58Z"
   },
   {
     "name": "MouseKeyboardMacroRecorder",
