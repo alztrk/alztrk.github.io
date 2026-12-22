@@ -2,7 +2,7 @@
   {
     "name": "opentaskbar",
     "description": "Lightweight macOS-inspired floating dock and taskbar replacement for Windows 10 and 11",
-    "stars": 776,
+    "stars": 779,
     "forks": 63,
     "language": "Rust",
     "topics": [
@@ -193,7 +193,7 @@
     ],
     "url": "https://github.com/alztrk/bozkurt",
     "homepage": null,
-    "pushed_at": "2026-12-22T07:23:54Z"
+    "pushed_at": "2026-12-22T18:46:51Z"
   },
   {
     "name": "remember-debug-log-auto-open",
