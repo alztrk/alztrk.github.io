@@ -2,7 +2,7 @@
   {
     "name": "opentaskbar",
     "description": "Lightweight macOS-inspired floating dock and taskbar replacement for Windows 10 and 11",
-    "stars": 779,
+    "stars": 780,
     "forks": 63,
     "language": "Rust",
     "topics": [
@@ -27,7 +27,7 @@
     ],
     "url": "https://github.com/alztrk/opentaskbar",
     "homepage": null,
-    "pushed_at": "2026-12-22T07:02:22Z"
+    "pushed_at": "2026-12-22T22:36:01Z"
   },
   {
     "name": "opencode-ip-rotator",
@@ -84,7 +84,7 @@
     "topics": [],
     "url": "https://github.com/alztrk/awesome-turkish-dev",
     "homepage": null,
-    "pushed_at": "2026-12-21T13:56:57Z"
+    "pushed_at": "2026-12-22T21:05:54Z"
   },
   {
     "name": "openchat",
@@ -146,6 +146,23 @@
     "pushed_at": "2026-09-17T10:55:04Z"
   },
   {
+    "name": "bozkurt",
+    "description": "Bozkurt: tek GPU ile sifirdan Turkce-Ingilizce kucuk dil modelleri (50M-1B), Rust veri hatti",
+    "stars": 1,
+    "forks": 0,
+    "language": "Python",
+    "topics": [
+      "decoder-only",
+      "language-models",
+      "pytorch",
+      "rust",
+      "turkish-nlp"
+    ],
+    "url": "https://github.com/alztrk/bozkurt",
+    "homepage": null,
+    "pushed_at": "2026-12-22T22:41:30Z"
+  },
+  {
     "name": "total-nuclear-devastation",
     "description": null,
     "stars": 1,
@@ -177,23 +194,6 @@
     "url": "https://github.com/alztrk/turkish-code-instructions",
     "homepage": null,
     "pushed_at": "2026-12-21T13:59:26Z"
-  },
-  {
-    "name": "bozkurt",
-    "description": "Bozkurt: tek GPU ile sifirdan Turkce-Ingilizce kucuk dil modelleri (50M-1B), Rust veri hatti",
-    "stars": 0,
-    "forks": 0,
-    "language": "Python",
-    "topics": [
-      "decoder-only",
-      "language-models",
-      "pytorch",
-      "rust",
-      "turkish-nlp"
-    ],
-    "url": "https://github.com/alztrk/bozkurt",
-    "homepage": null,
-    "pushed_at": "2026-12-22T18:46:51Z"
   },
   {
     "name": "remember-debug-log-auto-open",
