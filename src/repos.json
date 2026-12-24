@@ -2,7 +2,7 @@
   {
     "name": "opentaskbar",
     "description": "Lightweight macOS-inspired floating dock and taskbar replacement for Windows 10 and 11",
-    "stars": 781,
+    "stars": 782,
     "forks": 64,
     "language": "Rust",
     "topics": [
@@ -32,7 +32,7 @@
   {
     "name": "opencode-ip-rotator",
     "description": "Automated Cloudflare WARP IP rotator and proxy server for OpenCode Zen. Eliminates HTTP 429 rate limits, persists usage metrics in SQLite, and provides a clean management dashboard.",
-    "stars": 80,
+    "stars": 81,
     "forks": 19,
     "language": "Python",
     "topics": [
@@ -76,17 +76,6 @@
     "pushed_at": "2026-11-20T22:27:50Z"
   },
   {
-    "name": "awesome-turkish-dev",
-    "description": "🇹🇷 Türk yazılım geliştiricileri için küratörlü kaynak listesi — datasetler, araçlar, topluluklar, iş ilanları ve daha fazlası",
-    "stars": 6,
-    "forks": 5,
-    "language": null,
-    "topics": [],
-    "url": "https://github.com/alztrk/awesome-turkish-dev",
-    "homepage": null,
-    "pushed_at": "2026-12-22T21:05:54Z"
-  },
-  {
     "name": "openchat",
     "description": "A chat app for talking with different AI models, in the cloud or on your own device.",
     "stars": 6,
@@ -114,7 +103,18 @@
     ],
     "url": "https://github.com/alztrk/openchat",
     "homepage": null,
-    "pushed_at": "2026-12-17T04:34:04Z"
+    "pushed_at": "2026-12-24T04:33:46Z"
+  },
+  {
+    "name": "awesome-turkish-dev",
+    "description": "🇹🇷 Türk yazılım geliştiricileri için küratörlü kaynak listesi — datasetler, araçlar, topluluklar, iş ilanları ve daha fazlası",
+    "stars": 6,
+    "forks": 5,
+    "language": null,
+    "topics": [],
+    "url": "https://github.com/alztrk/awesome-turkish-dev",
+    "homepage": null,
+    "pushed_at": "2026-12-22T21:05:54Z"
   },
   {
     "name": "plainui",
@@ -160,7 +160,7 @@
     ],
     "url": "https://github.com/alztrk/bozkurt",
     "homepage": null,
-    "pushed_at": "2026-12-23T21:30:17Z"
+    "pushed_at": "2026-12-24T01:09:28Z"
   },
   {
     "name": "total-nuclear-devastation",
