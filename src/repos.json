@@ -27,7 +27,7 @@
     ],
     "url": "https://github.com/alztrk/opentaskbar",
     "homepage": null,
-    "pushed_at": "2026-12-26T16:34:35Z"
+    "pushed_at": "2026-12-26T21:06:58Z"
   },
   {
     "name": "opencode-ip-rotator",
@@ -73,7 +73,18 @@
     ],
     "url": "https://github.com/alztrk/OpenWidget",
     "homepage": "https://github.com/alztrk/OpenWidget/releases",
-    "pushed_at": "2026-11-20T22:27:50Z"
+    "pushed_at": "2026-12-26T17:56:06Z"
+  },
+  {
+    "name": "awesome-turkish-dev",
+    "description": "🇹🇷 Türk yazılım geliştiricileri için küratörlü kaynak listesi — datasetler, araçlar, topluluklar, iş ilanları ve daha fazlası",
+    "stars": 6,
+    "forks": 7,
+    "language": null,
+    "topics": [],
+    "url": "https://github.com/alztrk/awesome-turkish-dev",
+    "homepage": null,
+    "pushed_at": "2026-12-26T17:52:34Z"
   },
   {
     "name": "openchat",
@@ -104,17 +115,6 @@
     "url": "https://github.com/alztrk/openchat",
     "homepage": null,
     "pushed_at": "2026-12-24T04:33:46Z"
-  },
-  {
-    "name": "awesome-turkish-dev",
-    "description": "🇹🇷 Türk yazılım geliştiricileri için küratörlü kaynak listesi — datasetler, araçlar, topluluklar, iş ilanları ve daha fazlası",
-    "stars": 6,
-    "forks": 7,
-    "language": null,
-    "topics": [],
-    "url": "https://github.com/alztrk/awesome-turkish-dev",
-    "homepage": null,
-    "pushed_at": "2026-12-22T21:05:54Z"
   },
   {
     "name": "plainui",
@@ -204,7 +204,7 @@
     "topics": [],
     "url": "https://github.com/alztrk/OpenBuild",
     "homepage": null,
-    "pushed_at": "2026-12-26T17:09:49Z"
+    "pushed_at": "2026-12-26T17:39:00Z"
   },
   {
     "name": "remember-debug-log-auto-open",
