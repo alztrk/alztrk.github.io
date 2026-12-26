@@ -2,7 +2,7 @@
   {
     "name": "opentaskbar",
     "description": "Lightweight macOS-inspired floating dock and taskbar replacement for Windows 10 and 11",
-    "stars": 848,
+    "stars": 850,
     "forks": 69,
     "language": "Rust",
     "topics": [
@@ -27,7 +27,7 @@
     ],
     "url": "https://github.com/alztrk/opentaskbar",
     "homepage": null,
-    "pushed_at": "2026-12-26T00:11:58Z"
+    "pushed_at": "2026-12-26T11:12:55Z"
   },
   {
     "name": "opencode-ip-rotator",
@@ -160,7 +160,7 @@
     ],
     "url": "https://github.com/alztrk/bozkurt",
     "homepage": null,
-    "pushed_at": "2026-12-25T16:31:35Z"
+    "pushed_at": "2026-12-26T11:15:23Z"
   },
   {
     "name": "total-nuclear-devastation",
