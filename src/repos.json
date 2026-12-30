@@ -2,7 +2,7 @@
   {
     "name": "opentaskbar",
     "description": "Lightweight macOS-inspired floating dock and taskbar replacement for Windows 10 and 11",
-    "stars": 861,
+    "stars": 863,
     "forks": 72,
     "language": "Rust",
     "topics": [
@@ -51,7 +51,7 @@
     ],
     "url": "https://github.com/alztrk/opencode-ip-rotator",
     "homepage": null,
-    "pushed_at": "2026-12-18T18:52:05Z"
+    "pushed_at": "2026-12-30T18:00:44Z"
   },
   {
     "name": "OpenWidget",
@@ -79,7 +79,7 @@
     "name": "awesome-turkish-dev",
     "description": "🇹🇷 Türk yazılım geliştiricileri için küratörlü kaynak listesi — datasetler, araçlar, topluluklar, iş ilanları ve daha fazlası",
     "stars": 6,
-    "forks": 9,
+    "forks": 10,
     "language": null,
     "topics": [],
     "url": "https://github.com/alztrk/awesome-turkish-dev",
@@ -119,7 +119,7 @@
   {
     "name": "bozkurt",
     "description": "Bozkurt: tek GPU ile sifirdan Turkce-Ingilizce kucuk dil modelleri (50M-1B), Rust veri hatti",
-    "stars": 2,
+    "stars": 3,
     "forks": 0,
     "language": "Python",
     "topics": [
