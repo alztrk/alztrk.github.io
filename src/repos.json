@@ -117,6 +117,23 @@
     "pushed_at": "2026-12-24T04:33:46Z"
   },
   {
+    "name": "bozkurt",
+    "description": "Bozkurt: tek GPU ile sifirdan Turkce-Ingilizce kucuk dil modelleri (50M-1B), Rust veri hatti",
+    "stars": 2,
+    "forks": 0,
+    "language": "Python",
+    "topics": [
+      "decoder-only",
+      "language-models",
+      "pytorch",
+      "rust",
+      "turkish-nlp"
+    ],
+    "url": "https://github.com/alztrk/bozkurt",
+    "homepage": null,
+    "pushed_at": "2026-12-26T11:15:23Z"
+  },
+  {
     "name": "plainui",
     "description": "PlainUI is a native, customizable UI library for GPUI",
     "stars": 2,
@@ -144,23 +161,6 @@
     "url": "https://github.com/alztrk/OpenMail",
     "homepage": null,
     "pushed_at": "2026-09-17T10:55:04Z"
-  },
-  {
-    "name": "bozkurt",
-    "description": "Bozkurt: tek GPU ile sifirdan Turkce-Ingilizce kucuk dil modelleri (50M-1B), Rust veri hatti",
-    "stars": 1,
-    "forks": 0,
-    "language": "Python",
-    "topics": [
-      "decoder-only",
-      "language-models",
-      "pytorch",
-      "rust",
-      "turkish-nlp"
-    ],
-    "url": "https://github.com/alztrk/bozkurt",
-    "homepage": null,
-    "pushed_at": "2026-12-26T11:15:23Z"
   },
   {
     "name": "total-nuclear-devastation",
