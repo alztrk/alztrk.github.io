@@ -27,7 +27,7 @@
     ],
     "url": "https://github.com/alztrk/opentaskbar",
     "homepage": null,
-    "pushed_at": "2026-12-30T23:53:29Z"
+    "pushed_at": "2026-12-31T09:19:25Z"
   },
   {
     "name": "opencode-ip-rotator",
@@ -76,17 +76,6 @@
     "pushed_at": "2026-12-26T17:56:06Z"
   },
   {
-    "name": "awesome-turkish-dev",
-    "description": "🇹🇷 Türk yazılım geliştiricileri için küratörlü kaynak listesi — datasetler, araçlar, topluluklar, iş ilanları ve daha fazlası",
-    "stars": 6,
-    "forks": 10,
-    "language": null,
-    "topics": [],
-    "url": "https://github.com/alztrk/awesome-turkish-dev",
-    "homepage": null,
-    "pushed_at": "2026-12-27T17:57:37Z"
-  },
-  {
     "name": "openchat",
     "description": "A chat app for talking with different AI models, in the cloud or on your own device.",
     "stars": 6,
@@ -114,7 +103,18 @@
     ],
     "url": "https://github.com/alztrk/openchat",
     "homepage": null,
-    "pushed_at": "2026-12-24T04:33:46Z"
+    "pushed_at": "2026-12-31T04:33:37Z"
+  },
+  {
+    "name": "awesome-turkish-dev",
+    "description": "🇹🇷 Türk yazılım geliştiricileri için küratörlü kaynak listesi — datasetler, araçlar, topluluklar, iş ilanları ve daha fazlası",
+    "stars": 6,
+    "forks": 10,
+    "language": null,
+    "topics": [],
+    "url": "https://github.com/alztrk/awesome-turkish-dev",
+    "homepage": null,
+    "pushed_at": "2026-12-27T17:57:37Z"
   },
   {
     "name": "bozkurt",
