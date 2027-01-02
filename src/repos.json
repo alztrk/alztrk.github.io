@@ -2,8 +2,8 @@
   {
     "name": "opentaskbar",
     "description": "Lightweight macOS-inspired floating dock and taskbar replacement for Windows 10 and 11",
-    "stars": 869,
-    "forks": 73,
+    "stars": 870,
+    "forks": 72,
     "language": "Rust",
     "topics": [
       "customization",
@@ -33,7 +33,7 @@
     "name": "opencode-ip-rotator",
     "description": "Automated Cloudflare WARP IP rotator and proxy server for OpenCode Zen. Eliminates HTTP 429 rate limits, persists usage metrics in SQLite, and provides a clean management dashboard.",
     "stars": 91,
-    "forks": 22,
+    "forks": 23,
     "language": "Python",
     "topics": [
       "ai-proxy",
