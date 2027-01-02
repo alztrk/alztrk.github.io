@@ -2,7 +2,7 @@
   {
     "name": "opentaskbar",
     "description": "Lightweight macOS-inspired floating dock and taskbar replacement for Windows 10 and 11",
-    "stars": 870,
+    "stars": 872,
     "forks": 72,
     "language": "Rust",
     "topics": [
@@ -79,7 +79,7 @@
     "name": "awesome-turkish-dev",
     "description": "🇹🇷 Türk yazılım geliştiricileri için küratörlü kaynak listesi — datasetler, araçlar, topluluklar, iş ilanları ve daha fazlası",
     "stars": 6,
-    "forks": 10,
+    "forks": 11,
     "language": null,
     "topics": [],
     "url": "https://github.com/alztrk/awesome-turkish-dev",
